@@ -141,13 +141,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Unity/ООП/5. Поліморфізм.md",
+                "file": "Calendar/2025-08-21.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Вміст 5. Поліморфізм"
+              "title": "Вміст 2025-08-21"
             }
           },
           {
@@ -189,10 +189,11 @@
       "templates:Вставити шаблон": false,
       "command-palette:Відкрити меню команд": false,
       "obsidian-kanban:Create new board": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "git-integration:Open git menu": false
     }
   },
-  "active": "66f5a54bad7c5492",
+  "active": "dfe6a2354192f3b1",
   "lastOpenFiles": [
     "Calendar/2025-08-21.md",
     "Unity/ООП/5. Поліморфізм.md",
