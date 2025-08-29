@@ -1,0 +1,233 @@
+{
+  "main": {
+    "id": "c7c702c1af89bcf4",
+    "type": "split",
+    "children": [
+      {
+        "id": "de3ae24691d97f11",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "66f5a54bad7c5492",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Calendar/2025-08-21.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2025-08-21"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d0f40d995ab4ad7f",
+    "type": "split",
+    "children": [
+      {
+        "id": "e97e7929e35d8d43",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "61c5937b5af1f75c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловий менеджер"
+            }
+          },
+          {
+            "id": "afbe0a8d2297ce7a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Пошук"
+            }
+          },
+          {
+            "id": "efea08e683ebbd7e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f9177bf69d185369",
+    "type": "split",
+    "children": [
+      {
+        "id": "76cd84afe4e03f24",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4e922b98cb604cd9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Calendar/2025-07-30.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Зворотні посилання для 2025-07-30"
+            }
+          },
+          {
+            "id": "1ecf12edce1060e9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "ae5bd9717655d3ac",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "05e67872c0b7700a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Unity/ООП/5. Поліморфізм.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Вміст 5. Поліморфізм"
+            }
+          },
+          {
+            "id": "68ed09024add361b",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "pinned": true,
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          },
+          {
+            "id": "dfe6a2354192f3b1",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Відкрити провідник файлів": false,
+      "graph:Граф": false,
+      "canvas:Створити нове полотно": false,
+      "daily-notes:Сьогоднішня нотатка": false,
+      "templates:Вставити шаблон": false,
+      "command-palette:Відкрити меню команд": false,
+      "obsidian-kanban:Create new board": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "66f5a54bad7c5492",
+  "lastOpenFiles": [
+    "Calendar/2025-08-21.md",
+    "Unity/ООП/5. Поліморфізм.md",
+    "Unity/PastedImages/Pasted image 20250828124040.png",
+    "Unity/HotKey.md",
+    "Untitled Kanban.md",
+    "Unity/PastedImages/Pasted image 20250828145746.png",
+    "Unity/PastedImages/Pasted image 20250828124102.png",
+    "Unity/PastedImages",
+    "Calendar/2025-08-29.md",
+    "Calendar/2025-08-27.md",
+    "Calendar/2025-08-25.md",
+    "Calendar/2025-08-01.md",
+    "Calendar/2025-07-31.md",
+    "Calendar/2025-07-30.md",
+    "Unity/ООП/1. Класи.md",
+    "Unity/PastedImages/Pasted image 20250828150005.png",
+    "Unity/ООП/Без назви.md",
+    "Опис AI для ГО.md",
+    "Unity/ООП/4. Наслідування.md",
+    "Unity/PastedImages/Pasted image 20250828145429.png",
+    "Unity/PastedImages/Pasted image 20250828145350.png",
+    "Unity/PastedImages/Pasted image 20250828145253.png",
+    "Unity/PastedImages/Pasted image 20250828145233.png",
+    "Unity/PastedImages/Pasted image 20250828145100.png",
+    "Unity/ООП/3. Інкапсуляція.md",
+    "Unity/PastedImages/Pasted image 20250828144853.png",
+    "Unity/ООП/2. Абстракції.md",
+    "Unity/ООП",
+    "Unity",
+    "Templates/{{YYYY-MM-DD}}.md",
+    "Untitled Kanban 1.md",
+    "Calendar/2025-07-29.md",
+    "Welcome.md",
+    "Templates",
+    "Calendar"
+  ]
+}
