@@ -166,10 +166,14 @@
             "id": "dfe6a2354192f3b1",
             "type": "leaf",
             "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
+              "type": "markdown",
+              "state": {
+                "file": "Calendar/2025-08-30.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2025-08-30"
             }
           }
         ],
@@ -189,12 +193,12 @@
       "templates:Вставити шаблон": false,
       "command-palette:Відкрити меню команд": false,
       "obsidian-kanban:Create new board": false,
-      "obsidian-git:Open Git source control": false,
       "git-integration:Open git menu": false
     }
   },
   "active": "dfe6a2354192f3b1",
   "lastOpenFiles": [
+    "Calendar/2025-08-30.md",
     "Calendar/2025-08-21.md",
     "Unity/ООП/5. Поліморфізм.md",
     "Unity/PastedImages/Pasted image 20250828124040.png",
